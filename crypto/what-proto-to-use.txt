@@ -1,0 +1,4 @@
+AES-CBC: Good for general-purpose encryption with manual padding.
+AES-GCM: Best for authenticated encryption in secure communications.
+RSA: Ideal for key exchange or small data encryption.
+Hybrid encryption: Combines AES and RSA for large-scale secure data transfer.
